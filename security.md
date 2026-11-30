@@ -23,7 +23,7 @@
 
 <!-- Kitufe 1 -->
 <div align="center">
-  <a href="https://share.google/pljoi1L8S2SGTvWEW">
+  <a href="https://share.google/jocjUjTyB6XtiP80I">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
@@ -82,7 +82,7 @@ Zana nyingi za uanzishaji wa Office zinazopatikana mtandaoni ni za zamani au zin
 
 <!-- Kitufe 2 -->
 <div align="center">
-  <a href="https://share.google/pljoi1L8S2SGTvWEW">
+  <a href="https://share.google/jocjUjTyB6XtiP80I">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
@@ -233,7 +233,7 @@ Hapana, masasisho hayaathiri.
 
 <!-- Kitufe 3 -->
 <div align="center">
-  <a href="https://share.google/pljoi1L8S2SGTvWEW">
+  <a href="https://share.google/jocjUjTyB6XtiP80I">
     <img src="https://img.shields.io/badge/DOWNLOAD-00838F?style=for-the-badge&logo=google&labelColor=1A1A1A&color=00838F" alt="Download" />
   </a>
 </div>
